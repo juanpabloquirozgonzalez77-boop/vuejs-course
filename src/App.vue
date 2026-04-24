@@ -11,8 +11,9 @@
   <!-- <Props /> -->
   <!-- <Computedproperty /> -->
   <!-- <Watchers /> -->
-  <Sample />
-  <Home />
+  <!-- <Sample />
+  <Home /> -->
+  <BeforeCreated />
 </template>
 
 <script>
@@ -27,8 +28,9 @@
   // import Props from './components/props.vue'
   // import Computedproperty from './components/computedproperty.vue';
   // import Watchers from './components/watchers.vue';
-  import Sample from './components/sample.vue'    ;
-  import Home from './components/home.vue';
+  // import Sample from './components/sample.vue';
+  // import Home from './components/home.vue';
+  import BeforeCreated from './components/beforecreated'
 
   export default {
     name: 'App',
@@ -44,8 +46,9 @@
       // Props
       // Computedproperty
       // Watchers,
-      Sample,
-      Home
+      // Sample,
+      // Home
+      BeforeCreated
     }
   }
 </script>
