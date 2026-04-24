@@ -27,7 +27,7 @@
   // import Props from './components/props.vue'
   // import Computedproperty from './components/computedproperty.vue';
   // import Watchers from './components/watchers.vue';
-  import Sample from './components/sample.vue'
+  import Sample from './components/sample.vue'    ;
   import Home from './components/home.vue';
 
   export default {

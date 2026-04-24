@@ -8,6 +8,10 @@
         <Second />
         <Third />  -->
         <component :is="active" />   
+
+        <teleport to='#header'>
+            <Header />  
+        </teleport>   
     </template>
 
     <script>
@@ -15,10 +19,11 @@
         import Second from './second.vue';
         import Third from './third.vue';
         import Watchers from './watchers.vue';
+        import Header from './Header.vue';
 
         export default  {
             name:  'home-com',
-            components: { First, Second, Third, Watchers },
+            components: { First, Second, Third, Watchers, Header },
             data() {
                 return {
                     active: 'First'
@@ -32,5 +37,4 @@
             color: brown;
             font-weight: bold;
         }
-        
     </style>
