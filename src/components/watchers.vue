@@ -9,6 +9,12 @@
         <template v-slot:main><h1>Price$</h1></template>
         <template v-slot:footer><button>Buy Now</button></template>
     </Childslot>
+    <Childslot>
+        <template v-slot:header><h1>First Heading</h1></template>
+        <template v-slot:section><h1>Product Name</h1></template>
+        <template v-slot:main><h1>Price$</h1></template>
+        <template v-slot:footer><button>Buy Now</button></template>
+    </Childslot>
 </template>
 
 <script>

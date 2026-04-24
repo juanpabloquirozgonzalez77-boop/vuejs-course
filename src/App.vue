@@ -10,7 +10,9 @@
   <!-- <Form /> -->
   <!-- <Props /> -->
   <!-- <Computedproperty /> -->
-  <Watchers />
+  <!-- <Watchers /> -->
+  <Sample />
+  <Home />
 </template>
 
 <script>
@@ -24,7 +26,9 @@
   // import Form from './components/form.vue'
   // import Props from './components/props.vue'
   // import Computedproperty from './components/computedproperty.vue';
-  import Watchers from './components/watchers.vue';
+  // import Watchers from './components/watchers.vue';
+  import Sample from './components/sample.vue'
+  import Home from './components/home.vue';
 
   export default {
     name: 'App',
@@ -39,7 +43,9 @@
       // Form
       // Props
       // Computedproperty
-      Watchers
+      // Watchers,
+      Sample,
+      Home
     }
   }
 </script>
