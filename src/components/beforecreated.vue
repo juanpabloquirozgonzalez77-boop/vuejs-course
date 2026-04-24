@@ -8,12 +8,18 @@
         data() {
             console.error('created')
         },
-        beforeCreate() {
-            alert('Page loading...')
+        // beforeCreate() {
+        //     alert('Page loading...')
+        // },
+        // created() {
+        //     alert('Page Loaded')
+        // }
+        beforeMount() {
+            console.log("This is a beforeUnmount Method", this.$el)
         },
-        created() {
-            alert('Page Loaded')
-        }
+        mounted() {
+            console.log("This is a Mounted Method", this.$el)
+        },
     }
 </script>
 
