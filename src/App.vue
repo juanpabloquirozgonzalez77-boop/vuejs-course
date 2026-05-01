@@ -48,7 +48,7 @@
       // Watchers,
       // Sample,
       // Home
-      BeforeCreated
+      BeforeCreated 
     }
   }
 </script>
